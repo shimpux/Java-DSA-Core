@@ -14,6 +14,6 @@ A structured repository covering Core Java fundamentals, Object-Oriented Program
 ---
 
 ### Tech Stack
-* **Language:** Java (JDK 26)
+* **Language:** Java (JDK 25)
 * **Environment:** Visual Studio Code
 * **Version Control:** Git & GitHub
