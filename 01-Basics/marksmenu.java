@@ -5,7 +5,7 @@ public class marksmenu {
         Scanner sc = new Scanner(System.in);
         int n;
 
-        do {
+        do { // Keep showing the menu until the user enters 0
             
             System.out.print("Enter 1 to enter marks or 0 to stop : ");
             n = sc.nextInt();

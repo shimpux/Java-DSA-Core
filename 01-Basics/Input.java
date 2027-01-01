@@ -7,7 +7,7 @@ public class Input {
         String name = sc.next();
         System.out.println("My name is : " + name);
 
-        sc.nextLine(); 
+        sc.nextLine(); // // nextInt() leaves the Enter key (\n), so add one extra nextLine() before reading text
         String bio = sc.nextLine();
         System.out.println(bio);
 

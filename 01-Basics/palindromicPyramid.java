@@ -12,7 +12,7 @@ public class palindromicPyramid {
                 System.out.print(" ");
             }
 
-
+            // First count down (i to 1), then count up (2 to i)
             for (int j = i; j >= 1; j--) {
                 System.out.print(j);
             }

@@ -12,7 +12,7 @@ public class diamond {
                 System.out.print(" ");
             }
 
-            int stars = 2 * i - 1;
+            int stars = 2 * i - 1; // Odd number of stars (2 * i - 1) keeps it centered
             for (int j = 1; j <= stars; j++) {
                 System.out.print("*");
             }

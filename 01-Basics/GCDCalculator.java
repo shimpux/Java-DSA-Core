@@ -2,7 +2,7 @@ import java.util.*;;
 
 public class GCDCalculator {
     
-    public static int gcdCalculate(int a, int b) {
+    public static int gcdCalculate(int a, int b) { // Keep reducing the bigger number until both match to get the GCD
         int gcd = 1;
         for (int i = 1; i <= a && i <= b; i++) {
             if (a % i == 0 && b % i == 0) {

@@ -15,7 +15,7 @@ public class PascalTriangle {
             int val = 1;
             for (int j = 0; j <= i; j++) {
                 System.out.print(val + " ");
-                val = val * (i - j) / (j + 1);
+                val = val * (i - j) / (j + 1); // Next number formula: val = val * (i - j) / (j + 1)
             }
             System.out.println();
         }

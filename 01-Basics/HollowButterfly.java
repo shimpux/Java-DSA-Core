@@ -16,6 +16,7 @@ public class HollowButterfly {
                 }
             }
 
+            // Print stars on the edges; middle gap is 2 * (n - i)
             int spaces = 2 * (n - i);
             for (int j = 1; j <= spaces; j++) {
                 System.out.print(" ");

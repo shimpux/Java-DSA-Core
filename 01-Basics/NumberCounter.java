@@ -5,7 +5,7 @@ public class NumberCounter {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter 0 or 1 : ");
         int choice = sc.nextInt();
-
+        // Keep counters outside the loop so the values stay saved
         int positive = 0;
         int negative = 0;
         int zero = 0;

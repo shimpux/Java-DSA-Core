@@ -3,7 +3,7 @@ import java.util.*;
 public class PowerCalculator {
 
     public static int calculatePower(int base, int power) {
-        int result = 1;
+        int result = 1; // Start result at 1 so power 0 gives 1
 
         for (int i = 1; i <= power; i++) {
             result = result * base;

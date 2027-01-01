@@ -6,7 +6,7 @@ public class Primecheck {
         System.out.print("Enter a number : ");
         int number = sc.nextInt();
 
-        boolean isPrime = true;
+        boolean isPrime = true; // 1 is not prime; stop checking as soon as a divisor is found
         if (number <= 1) {
             isPrime = false;
         }

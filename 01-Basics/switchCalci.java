@@ -24,7 +24,7 @@ public class switchCalci {
                 int mul = a * b;
                 System.out.println("Multliplication : " + mul);
                 break;
-            case 4:
+            case 4: // Check for 0 before dividing
                 if (b == 0){
                     System.out.println("Error: Cannot divide by zero. ");
                 } else {

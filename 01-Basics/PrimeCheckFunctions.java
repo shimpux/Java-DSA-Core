@@ -3,7 +3,7 @@ import java.util.*;
 public class PrimeCheckFunctions {
     
     public static void primeCheck(int n) {
-        if (n == 1) {
+        if (n == 1) { // 1 is not prime; stop checking as soon as a divisor is found
             System.out.print("1 is neither prime nor composite");
             return;   
         }
